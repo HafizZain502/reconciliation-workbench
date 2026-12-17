@@ -2,6 +2,8 @@
 
 Reconcile orders, payment processor events and ledger entries with SQL and Python, and trace every difference to a row.
 
+**Try it in your browser:** [would you sign off?](https://hafizzain502.github.io/analytics-playground/reconciliation/) (synthetic data, about a minute, no install).
+
 **The question:** two reports agree to the cent. Would you sign off?
 
 | Report A | | Report B | |
