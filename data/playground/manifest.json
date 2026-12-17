@@ -4,7 +4,7 @@
   "schema_version": 1,
   "generator_version": "1.0.0",
   "source_repository": "reconciliation-workbench",
-  "engine_sha256": "3998395219eb1e005a6784f8b80fb2ec4fb031c44f07455910f5c8223b138bb8",
+  "engine_sha256": "7629295bba5a445e35a5bbbac391ecf3d66644d5a9bd95ba28991588faa82e8b",
   "sample_sha256": "e97e721650f6eaadeb4d01657b7a08ee316ff2c7c2db883709ebba1f1ad63e90",
   "refresh_command": "python scripts/export_playground.py",
   "expected": {

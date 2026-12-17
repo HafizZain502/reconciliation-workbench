@@ -1,4 +1,4 @@
--- Schema for the reconciliation workbench. Dialect: SQLite 3 (tested on 3.45 and 3.53).
+-- Schema for the reconciliation workbench. Dialect: SQLite 3 (tested on 3.51 and 3.53).
 -- Every result row carries run_id, so a rerun with identical inputs replaces its own rows.
 
 CREATE TABLE IF NOT EXISTS run (
