@@ -1,0 +1,12 @@
+check,key,currency,status,needs_action,left_in_period,right_in_period,gap,left_late,right_late,timing_explained,unexplained,left_lines,right_lines,hint
+orders_vs_captures,W-10040,USD,amount_mismatch,yes,120.00,100.00,20.00,0.00,0.00,0.00,20.00,1,1,
+orders_vs_captures,W-10041,USD,timing,no,18.75,0.00,18.75,0.00,18.75,18.75,0.00,1,1,
+processor_vs_ledger,000739,USD,missing_in_right,yes,43.10,0.00,43.10,0.00,0.00,0.00,43.10,1,0,possible match if leading zeros were ignored: 739
+processor_vs_ledger,739,USD,missing_in_left,yes,0.00,43.10,-43.10,0.00,0.00,0.00,-43.10,0,1,possible match if leading zeros were ignored: 000739
+processor_vs_ledger,M5038,"EUR,USD",currency_mismatch,yes,,,,,,,,1,1,
+processor_vs_ledger,W-10031,USD,timing,no,60.00,80.00,-20.00,0.00,-20.00,-20.00,0.00,2,2,
+processor_vs_ledger,W-10032,USD,timing,no,64.50,0.00,64.50,0.00,64.50,64.50,0.00,1,1,
+processor_vs_ledger,W-10033,USD,amount_mismatch,yes,37.50,50.00,-12.50,0.00,0.00,0.00,-12.50,2,1,
+processor_vs_ledger,W-10034,USD,missing_in_right,yes,39.99,0.00,39.99,0.00,0.00,0.00,39.99,1,0,
+processor_vs_ledger,W-10036,USD,ambiguous_duplicate,yes,,,,,,,,2,2,
+processor_vs_ledger,W-10037,USD,unknown_amount,yes,,,,,,,,1,1,

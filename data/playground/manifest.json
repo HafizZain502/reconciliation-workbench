@@ -1,0 +1,177 @@
+{
+  "fixture": "reconciliation.json",
+  "fixture_sha256": "76ef8329211eece502cd55be5251aa6bffd5a274a6a426e9aa56ab5c80ba619c",
+  "schema_version": 1,
+  "generator_version": "1.0.0",
+  "source_repository": "reconciliation-workbench",
+  "engine_sha256": "3998395219eb1e005a6784f8b80fb2ec4fb031c44f07455910f5c8223b138bb8",
+  "sample_sha256": "e97e721650f6eaadeb4d01657b7a08ee316ff2c7c2db883709ebba1f1ad63e90",
+  "refresh_command": "python scripts/export_playground.py",
+  "expected": {
+    "two_totals": {
+      "2026-12-01T00:00": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 1,
+          "missing_in_left": 1,
+          "missing_in_right": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "USD",
+            "left_total": 10000,
+            "right_total": 10000,
+            "net_gap": 0,
+            "timing_explained": 0,
+            "unexplained": 0,
+            "not_attributed": 0
+          }
+        ]
+      }
+    },
+    "late_refund": {
+      "2026-12-01T00:00": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 1,
+          "timing": 1,
+          "amount_mismatch": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "USD",
+            "left_total": 12000,
+            "right_total": 15500,
+            "net_gap": -3500,
+            "timing_explained": -2000,
+            "unexplained": -1500,
+            "not_attributed": 0
+          }
+        ]
+      },
+      "2026-12-01T00:30": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 1,
+          "timing": 1,
+          "amount_mismatch": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "USD",
+            "left_total": 12000,
+            "right_total": 15500,
+            "net_gap": -3500,
+            "timing_explained": -2000,
+            "unexplained": -1500,
+            "not_attributed": 0
+          }
+        ]
+      },
+      "2026-12-01T00:45": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 2,
+          "amount_mismatch": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "USD",
+            "left_total": 12000,
+            "right_total": 13500,
+            "net_gap": -1500,
+            "timing_explained": 0,
+            "unexplained": -1500,
+            "not_attributed": 0
+          }
+        ]
+      },
+      "2026-12-01T01:00": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 2,
+          "amount_mismatch": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "USD",
+            "left_total": 12000,
+            "right_total": 13500,
+            "net_gap": -1500,
+            "timing_explained": 0,
+            "unexplained": -1500,
+            "not_attributed": 0
+          }
+        ]
+      }
+    },
+    "sample_processor_vs_ledger": {
+      "2026-12-01T00:00": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 33,
+          "timing": 2,
+          "missing_in_left": 1,
+          "missing_in_right": 2,
+          "amount_mismatch": 1,
+          "currency_mismatch": 1,
+          "unknown_amount": 1,
+          "ambiguous_duplicate": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "EUR",
+            "left_total": 39621,
+            "right_total": 29721,
+            "net_gap": 9900,
+            "timing_explained": 0,
+            "unexplained": 0,
+            "not_attributed": 9900
+          },
+          {
+            "currency": "USD",
+            "left_total": 352032,
+            "right_total": 341825,
+            "net_gap": 10207,
+            "timing_explained": 4450,
+            "unexplained": 2749,
+            "not_attributed": 3008
+          }
+        ]
+      },
+      "2026-12-01T01:00": {
+        "run_status": "exceptions",
+        "status_counts": {
+          "matched": 34,
+          "timing": 2,
+          "missing_in_left": 1,
+          "missing_in_right": 2,
+          "amount_mismatch": 1,
+          "currency_mismatch": 1,
+          "unknown_amount": 1,
+          "ambiguous_duplicate": 1
+        },
+        "currency_summary": [
+          {
+            "currency": "EUR",
+            "left_total": 39621,
+            "right_total": 29721,
+            "net_gap": 9900,
+            "timing_explained": 0,
+            "unexplained": 0,
+            "not_attributed": 9900
+          },
+          {
+            "currency": "USD",
+            "left_total": 353907,
+            "right_total": 339825,
+            "net_gap": 14082,
+            "timing_explained": 8325,
+            "unexplained": 2749,
+            "not_attributed": 3008
+          }
+        ]
+      }
+    }
+  }
+}

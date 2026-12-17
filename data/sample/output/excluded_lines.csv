@@ -1,0 +1,7 @@
+check,side,source_label,row,line_id,key,currency,amount,ts_utc,window,reason
+orders_vs_captures,right,processor captures,19,4000000000000049,W-10035,USD,74.25,2026-11-12T11:06:00Z,in_period,duplicate_id_exact_copy
+processor_vs_ledger,left,processor net,19,4000000000000049,W-10035,USD,74.25,2026-11-12T11:06:00Z,in_period,duplicate_id_exact_copy
+processor_vs_ledger,left,processor net,54,4000000000000057,W-10042,USD,22.00,2026-11-27T15:00:00Z,unplaced,event_type_not_reconciled
+processor_vs_ledger,right,ledger,20,JE-90036,W-10036,USD,60.00,2026-11-15T09:09:00Z,in_period,duplicate_id_conflict
+processor_vs_ledger,right,ledger,23,JE-90036,W-10036,USD,50.00,2026-11-16T09:10:00Z,in_period,duplicate_id_conflict
+processor_vs_ledger,right,ledger,32,JE-00048,W-10037,USD,,2026-11-20T13:19:00Z,in_period,amount_unknown

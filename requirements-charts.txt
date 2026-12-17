@@ -1,0 +1,2 @@
+# Only needed to rebuild assets/ with scripts/make_chart.py.
+matplotlib==3.11.0
